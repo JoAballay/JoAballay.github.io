@@ -1,0 +1,30 @@
+
+.summary {
+    text-align: justify;
+    font-family: Verdana;
+}
+
+.list {
+    background-color: rgb(235, 164, 164);
+}
+
+.imagen {
+  width: 250px;
+  height: auto; 
+  object-fit: cover; 
+  border-radius: 10px; 
+  margin: 20px; 
+}
+
+.imagen1 {
+    width: 20px;
+    height: auto; 
+    object-fit: cover; 
+    border-radius: 10px; 
+    margin: 20px; 
+}
+
+.texto{
+    width: 320px
+}
+
